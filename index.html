@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 7</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+        <div class="Form">
+            <h1>🍟 RESTAURANTE 🍕</h1>
+            <h4>Ingrese nombre del cliente</h4>
+            <input type="text" name="Nombre" id="Nombre">
+            <h4>Seleccione producto</h4>
+            <select name="Producto" id="Producto">
+                <option value="Pizza">Pizza</option>
+                <option value="Sopa">Sopa</option>
+                <option value="Lasaña">Lasaña</option>
+                <option value="Baleadas">Baleadas</option>
+            </select>
+            <h4>Ingrese cantidad a comprar</h4>
+            <input type="number" name="Cantidad" id="Cantidad">
+            <h4>Ingrese precio unitario</h4>
+            <input type="number" name="PrecioU" id="PrecioU">
+            <br><p id="mensaje"></p>
+            <button id="Registrar">Registrar venta</button>
+        </div>
+        <div class="Resultados">
+            <h1>RESULTADOS</h1>
+            <h4>Total vendido:</h4>
+            <label id="totalVendidos">0</label>
+            <h4>Producto más solicitado:</h4>
+            <label id="masSolicitado">NA</label>
+            <h4>Cliente con mayor compra:</h4>
+            <label id="mayorCompra">NA</label>
+        </div>
+    </section>
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Nombre</th>
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Precio Unitario</th>
+                <th>Subtotal</th>
+                <th>Descuento</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+
+        <tbody id="Pedidos"></tbody>
+    </table>
+
+    <script src="Pedidos.js"></script>
+</body>
+</html>

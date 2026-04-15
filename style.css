@@ -1,0 +1,120 @@
+body{
+    background-color: white;
+    color: #222222;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+section{
+    display: flex;
+    flex-direction: row;
+    align-items: space-between;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    gap: 1rem;
+    padding: 2em;
+}
+
+h4{
+    margin: 1.5rem 0.5em 0.5rem;
+}
+
+h2{
+    margin: 1rem;
+}
+
+@keyframes titulos{
+    0%{
+        background-position: 0% 0%;
+    }
+    100%{
+        background-position: -200% 0%;
+    }
+}
+
+.Form, .Resultados{
+    background-color: white;
+    border: 1px solid gray;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 1rem;
+    width: 45vw;
+    align-items: center;
+}
+
+* > input{
+    outline: none;
+    border: none;
+    border: 1px solid gray;
+    border-radius: 1rem;
+    padding: 0.5rem 1rem;
+    margin: 0;
+    width: 80%;
+}
+
+select{
+    outline: none;
+    border: none;
+    border: 1px solid gray;
+    border-radius: 1rem;
+    padding: 0.5rem 1rem;
+    margin: 0;
+    width: 90%;
+}
+
+button{
+    outline: none;
+    border: none;
+    border: 1px solid gray;
+    margin: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+.TablaProd, .TablaVenta{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+    width: 50vw;
+    /* height: 60vh; */
+    align-items: center;
+}
+
+.TablaVenta{
+    text-align: left;
+}
+
+table {
+    width: 100%;
+    color: rgb(43, 43, 43);
+}
+
+thead{
+    background-color: #222222;
+    color: white;
+}
+
+th{
+    color: white;
+}
+
+td {
+    text-align: center;
+    border: 1px solid gray;
+    font-weight: 300;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1f1f1;
+}
+
+tbody tr:hover {
+    background: rgb(235, 213, 255);
+    cursor: pointer;
+}
